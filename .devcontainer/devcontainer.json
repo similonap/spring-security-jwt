@@ -11,7 +11,7 @@
 			"installMaven": "false",
 			"installGradle": "true"
 		  },
-		  "ghcr.io/devcontainers/features/node:1": {},
+		  "ghcr.io/devcontainers/features/node:2": {},
 		  "ghcr.io/devcontainers-contrib/features/angular-cli:2": {},
 		  "ghcr.io/devcontainers-contrib/features/springboot-sdkman:2": {},
 		  "ghcr.io/devcontainers-contrib/features/typescript:2": {}
